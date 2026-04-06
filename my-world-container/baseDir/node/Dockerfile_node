@@ -1,0 +1,6 @@
+FROM node:10.15.1
+RUN echo "start in helloworld"
+ENV LANG C.UTF-8
+RUN mkdir -p /data/Helloworld/
+WORKDIR /data/Helloworld/
+

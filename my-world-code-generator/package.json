@@ -1,0 +1,22 @@
+{
+  "name": "testtransform",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "michael",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.16.4",
+    "jsdom": "^14.0.0",
+    "winston": "^3.2.1",
+    "winston-daily-rotate-file": "^3.8.0"
+  },
+  "devDependencies": {
+    "gulp": "^4.0.0",
+    "gulp-insert": "^0.5.0",
+    "gulp-replace": "^1.0.0"
+  }
+}

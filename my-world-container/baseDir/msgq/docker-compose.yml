@@ -1,0 +1,29 @@
+version: "2"
+services:
+  msgq:
+    image: hwmsgq_base:v0
+    container_name: "HWMsgQ"
+    ports:
+      - "61613:61613"
+      - "61614:61614"
+      - "61623:61623"
+      - "61624:61624"
+      - "61681:61681"
+      - "61680:61680"
+    entrypoint: ./bin/apollo-broker run
+    networks:
+      - hwbridge
+
+  redis:
+    image: redis:5.0-32bit 
+    container_name: "HwRedis"
+    ports:
+      - "6379:6379"
+    command: redis-server --requirepass 1234567890
+    networks:
+      - hwbridge
+
+networks:
+  hwbridge:
+    external:
+      name: hwbridge

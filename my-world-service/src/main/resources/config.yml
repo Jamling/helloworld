@@ -1,0 +1,16 @@
+extract-js: 
+  plugins: true
+  modules: true
+  lib: true
+  www: false
+
+redis:
+  host: "127.0.0.1"
+  port: 6379
+  password: "!hello@world!WP"
+
+innerserver:
+  account: "[{\"username\": \"hwbl01\", \"deadtime\": \"2019-12-30 00:00:00\", isadmin: 0}]"
+  currentdate: "2019-10-10 15:21:27"
+
+

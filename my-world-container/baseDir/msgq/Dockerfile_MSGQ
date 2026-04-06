@@ -1,0 +1,12 @@
+FROM openjdk:8-jdk
+RUN echo "start in helloworld"
+ENV LANG C.UTF-8
+RUN mkdir -p /data/Helloworld
+WORKDIR /data/Helloworld/
+RUN apt-get update && apt-get install -y vim telnet
+ADD resource/apache-apollo-1.7.1-unix-distro.tar.gz .
+ENV APOLLO_HOME="/data/Helloworld/apache-apollo-1.7.1"
+RUN cd /var/lib && ${APOLLO_HOME}/bin/apollo create hwbroker
+WORKDIR /var/lib/hwbroker/
+RUN mv ./etc/apollo.xml ./etc/apollo.xml.bak
+COPY etc/apollo.xml /var/lib/hwbroker/etc/apollo.xml

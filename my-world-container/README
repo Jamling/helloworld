@@ -1,0 +1,14 @@
+1.create bridge network first. 
+	#docker network create --driver=bridge --subnet=192.168.0.0/16 hwbridge
+  docker network create hwbridge
+
+2.pull base images.
+  ./baseDir/pullBaseImages.sh
+
+3.build baseDir image.
+  cd baseDir && ./buildImage.sh
+
+4.build bungee image.
+
+blocklycraft
+https://github.com/bgon/BlocklyCraft

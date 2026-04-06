@@ -1,0 +1,11 @@
+version: "2"
+services:
+  public:
+    image: registry:2
+    environment:
+      CONTAINER: docker_registry 
+    volumes:
+      - /data/DockerRegistry:/var/lib/registry
+    container_name: "HWDockerRegistry"
+    ports:
+      - "55000:5000"
